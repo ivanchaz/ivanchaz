@@ -1,29 +1,27 @@
-```
-                 _-====-__-======-__-========-_____-============-__
-               _(                                                 _)
-            OO(           _/_ _  _  _/_   _/_ _  _  _/_           )_
-           0  (_          (__(_)(_) (__   (__(_)(_) (__            _)
-         o0     (_                                                _)
-        o         '=-___-===-_____-========-___________-===-dwb-='
-      .o                                _________
-     . ______          ______________  |         |      _____
-   _()_||__|| ________ |            |  |_________|   __||___||__
-  (BNSF 1995| |      | |            | __Y______00_| |_         _|
- /-OO----OO""="OO--OO"="OO--------OO"="OO-------OO"="OO-------OO"=P
-#####################################################################
-```
+# Hi there 👋
 
-<!--
-**ivanchaz/ivanchaz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Ivan. I like building software, video games, and rockets, electrocuting myself with electronics, and learning how things work.
 
-Here are some ideas to get you started:
+## 🛠️ Stuff I use
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Languages:** Java, JavaScript, Golang
+- **DevOps:** Docker
+- **Tools:** Git, Vim
+
+## 🚀 Things I'm into
+
+- Aerospace
+- Game development
+- Music 🎺 🎹
+
+## 🔧 What I'm working on
+
+Mostly day-to-day work stuff. In my free time, I'm trying to build my own game (hope I can show it publicly, since most of them are in eternal WIP 🙏).
+
+## 📊 GitHub Stats
+
+![Ivan's GitHub stats](https://github-stats-extended.vercel.app/api?username=ivanchaz&show_icons=true&hide_border=true&theme=transparent)
+
+---
+
+Feel free to have a look around my repos :)
